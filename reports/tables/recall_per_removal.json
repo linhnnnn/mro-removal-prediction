@@ -1,0 +1,8 @@
+{
+  "removals": 46,
+  "without_a_positive_row": 6,
+  "caught_in_30fc_window": 33,
+  "recall_in_30fc_window": 0.717391304347826,
+  "caught_within_14_days": 40,
+  "recall_within_14_days": 0.8695652173913043
+}

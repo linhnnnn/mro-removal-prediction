@@ -1,0 +1,96 @@
+snapshot_date,aircraft_id,position,component_type,serial_number,risk_score,reason_1,reason_2,reason_3,unscheduled_removal_next_30fc
+2026-07-27,VN-AR17,ENG2,HYD_PUMP,SN000204,0.9525,temperature +17.2 C vs fleet baseline for this part and climate,oil debris 13.8 ppm,vibration +0.52 ips vs part-number baseline,1
+2026-06-22,VN-AY24,APU,APU_STARTER,SN000293,0.9513,temperature +17.3 C vs fleet baseline for this part and climate,oil debris 13.7 ppm,4 fault messages in the last 30 days,1
+2026-06-15,VN-BA26,ENG1,STARTER_GEN,SN000318,0.9435,temperature +17.3 C vs fleet baseline for this part and climate,oil debris 14.9 ppm,vibration +0.49 ips vs part-number baseline,1
+2026-06-08,VN-AW22,ENG2,HYD_PUMP,SN000261,0.9429,temperature +21.0 C vs fleet baseline for this part and climate,oil debris 13.2 ppm,vibration +0.41 ips vs part-number baseline,1
+2026-06-15,VN-AG06,ENG2,HYD_PUMP,SN000065,0.9376,temperature +22.7 C vs fleet baseline for this part and climate,oil debris 13.9 ppm,vibration +0.45 ips vs part-number baseline,1
+2026-07-20,VN-AX23,ENG1,BLEED_VALVE,SN000278,0.9338,temperature +16.8 C vs fleet baseline for this part and climate,vibration +0.82 ips vs part-number baseline,last fault code OTHER,1
+2026-09-28,VN-AC02,ENG1,BLEED_VALVE,SN000023,0.9259,temperature +18.5 C vs fleet baseline for this part and climate,vibration +0.44 ips vs part-number baseline,4 fault messages in the last 30 days,1
+2026-07-27,VN-AN13,ENG1,BLEED_VALVE,SN000157,0.8946,temperature +15.8 C vs fleet baseline for this part and climate,7 fault messages in the last 30 days,5 fault messages in the last 7 days,1
+2026-07-13,VN-AH07,APU,APU_STARTER,SN000086,0.8934,temperature +17.7 C vs fleet baseline for this part and climate,oil debris 13.2 ppm,7 fault messages in the last 30 days,1
+2026-06-29,VN-BA26,ENG1,BLEED_VALVE,SN000315,0.8848,temperature +18.0 C vs fleet baseline for this part and climate,vibration +0.44 ips vs part-number baseline,5 fault messages in the last 30 days,1
+2026-09-28,VN-BB27,ENG1,STARTER_GEN,SN000334,0.8725,temperature +16.5 C vs fleet baseline for this part and climate,oil debris 11.6 ppm,last fault code OTHER,1
+2026-07-27,VN-AX23,ENG1,BLEED_VALVE,SN000278,0.8665,temperature +15.9 C vs fleet baseline for this part and climate,9 fault messages in the last 30 days,fault messages (30d) +6 since last snapshot,1
+2026-08-17,VN-AO14,ENG1,BLEED_VALVE,SN000170,0.864,temperature +17.8 C vs fleet baseline for this part and climate,vibration +0.41 ips vs part-number baseline,4 fault messages in the last 30 days,1
+2026-08-10,VN-AG06,ENG1,BLEED_VALVE,SN000072,0.8312,temperature +15.4 C vs fleet baseline for this part and climate,5 fault messages in the last 30 days,2 fault messages in the last 7 days,1
+2026-09-28,VN-AP15,CTR,FUEL_PUMP,SN000181,0.8218,temperature +21.7 C vs fleet baseline for this part and climate,fault messages (30d) +6 since last snapshot,vibration +0.35 ips vs part-number baseline,1
+2026-09-21,VN-AD03,ENG2,HYD_PUMP,SN000030,0.8155,oil debris 12.1 ppm,temperature +12.9 C vs fleet baseline for this part and climate,4 fault messages in the last 30 days,1
+2026-06-15,VN-AT19,ENG1,BLEED_VALVE,SN000233,0.8048,temperature +23.2 C vs fleet baseline for this part and climate,4 fault messages in the last 30 days,last fault code OTHER,1
+2026-06-22,VN-AF05,CTR,FUEL_PUMP,SN000056,0.7901,temperature +23.2 C vs fleet baseline for this part and climate,last fault code OTHER,2 fault messages in the last 30 days,1
+2026-06-08,VN-AK10,ENG1,HYD_PUMP,SN000112,0.7785,5 fault messages in the last 30 days,temperature +11.8 C vs fleet baseline for this part and climate,oil debris 10.7 ppm,1
+2026-08-03,VN-AG06,ENG1,BLEED_VALVE,SN000072,0.7643,temperature +16.2 C vs fleet baseline for this part and climate,2 fault messages in the last 7 days,vibration +0.33 ips vs part-number baseline,0
+2026-06-08,VN-AG06,ENG2,HYD_PUMP,SN000065,0.7614,temperature +17.5 C vs fleet baseline for this part and climate,6 fault messages in the last 30 days,oil debris 10.1 ppm,0
+2026-08-10,VN-AF05,ENG1,BLEED_VALVE,SN000058,0.7305,temperature +13.5 C vs fleet baseline for this part and climate,5 fault messages in the last 30 days,vibration +0.38 ips vs part-number baseline,1
+2026-07-13,VN-AX23,ENG1,BLEED_VALVE,SN000278,0.7216,5 fault messages in the last 30 days,temperature +11.6 C vs fleet baseline for this part and climate,fault messages (30d) +4 since last snapshot,0
+2026-08-24,VN-AC02,ENG2,HYD_PUMP,SN000016,0.7119,oil debris 11.5 ppm,temperature +13.4 C vs fleet baseline for this part and climate,fault messages (30d) +5 since last snapshot,1
+2026-09-28,VN-AF05,ENG2,HYD_PUMP,SN000054,0.5757,temperature +13.0 C vs fleet baseline for this part and climate,oil debris 10.2 ppm,vibration +0.36 ips vs part-number baseline,0
+2026-06-29,VN-AV21,ENG1,BLEED_VALVE,SN000255,0.5674,temperature +17.6 C vs fleet baseline for this part and climate,last fault code OTHER,3 fault messages in the last 30 days,0
+2026-06-08,VN-AE04,ENG1,HYD_PUMP,SN000041,0.5512,temperature +20.6 C vs fleet baseline for this part and climate,oil debris 9.2 ppm,2 fault messages in the last 30 days,0
+2026-06-08,VN-AG06,CTR,FUEL_PUMP,SN000069,0.5335,temperature +19.1 C vs fleet baseline for this part and climate,last fault code OTHER,2 fault messages in the last 30 days,0
+2026-08-31,VN-AK10,ENG2,HYD_PUMP,SN000115,0.5253,oil debris 15.4 ppm,temperature +11.9 C vs fleet baseline for this part and climate,vibration +0.38 ips vs part-number baseline,1
+2026-07-13,VN-AJ09,APU,APU_STARTER,SN000110,0.4852,oil debris 12.4 ppm,temperature +12.6 C vs fleet baseline for this part and climate,5 fault messages in the last 30 days,1
+2026-07-27,VN-AG06,ENG1,BLEED_VALVE,SN000072,0.4668,temperature +14.2 C vs fleet baseline for this part and climate,4 fault messages in the last 30 days,3 fault messages in the last 7 days,0
+2026-08-24,VN-BE30,ENG1,BLEED_VALVE,SN000365,0.4275,5 fault messages in the last 30 days,temperature +11.8 C vs fleet baseline for this part and climate,fault messages (30d) +5 since last snapshot,0
+2026-09-14,VN-AD03,ENG2,HYD_PUMP,SN000030,0.4041,5 fault messages in the last 30 days,3 fault messages in the last 7 days,oil debris 9.2 ppm,0
+2026-09-21,VN-AE04,APU,APU_STARTER,SN000050,0.3813,oil debris 14.2 ppm,10 fault messages in the last 30 days,fault messages (30d) +9 since last snapshot,1
+2026-07-20,VN-AN13,ENG1,BLEED_VALVE,SN000157,0.3524,4 fault messages in the last 30 days,2 fault messages in the last 7 days,temperature +10.5 C vs fleet baseline for this part and climate,0
+2026-06-15,VN-AY24,APU,APU_STARTER,SN000293,0.3203,temperature +15.2 C vs fleet baseline for this part and climate,oil debris 8.8 ppm,temperature +14.0 C vs this unit's history,0
+2026-06-15,VN-AI08,ENG1,BLEED_VALVE,SN000095,0.2625,fault messages (30d) +6 since last snapshot,temperature +10.8 C vs fleet baseline for this part and climate,6 fault messages in the last 30 days,1
+2026-08-17,VN-BE30,ENG1,BLEED_VALVE,SN000365,0.1985,vibration +0.34 ips vs part-number baseline,temperature +11.9 C vs fleet baseline for this part and climate,temperature +11.1 C vs this unit's history,0
+2026-06-01,VN-AG06,ENG2,HYD_PUMP,SN000065,0.1781,temperature +15.2 C vs fleet baseline for this part and climate,fault messages (30d) +5 since last snapshot,5 fault messages in the last 30 days,0
+2026-09-21,VN-AC02,ENG1,BLEED_VALVE,SN000023,0.1631,temperature +12.8 C vs fleet baseline for this part and climate,7 fault messages in the last 30 days,last fault code OTHER,0
+2026-06-15,VN-BD29,ENG1,BLEED_VALVE,SN000351,0.1575,2 fault messages in the last 7 days,2 fault messages in the last 30 days,days_since_last_shop_visit = 552.0,0
+2026-07-20,VN-AR17,ENG2,HYD_PUMP,SN000204,0.1566,oil debris 10.6 ppm,7 fault messages in the last 30 days,temperature +11.8 C vs fleet baseline for this part and climate,1
+2026-07-13,VN-AD03,CTR,FUEL_PUMP,SN000034,0.1477,temperature +12.0 C vs fleet baseline for this part and climate,last fault code OTHER,3 fault messages in the last 30 days,1
+2026-06-15,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.1469,days_since_last_shop_visit = 591.0,cycles since installation 3.0x the part-number median,avg_fh_per_fc = 1.62,0
+2026-06-22,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.1419,days_since_last_shop_visit = 598.0,cycles since installation 3.1x the part-number median,fc_last_7d = 0.0,0
+2026-09-14,VN-AS18,ENG1,HYD_PUMP,SN000214,0.1393,4 fault messages in the last 30 days,fault messages (30d) +4 since last snapshot,temperature +9.2 C vs fleet baseline for this part and climate,0
+2026-06-22,VN-AP15,CTR,FUEL_PUMP,SN000180,0.1392,5 fault messages in the last 30 days,fault messages (30d) +4 since last snapshot,last fault code OTHER,1
+2026-06-08,VN-AC02,CTR,FUEL_PUMP,SN000019,0.1357,temperature +11.8 C vs fleet baseline for this part and climate,last fault code OTHER,5 fault messages in the last 30 days,1
+2026-06-01,VN-AC02,CTR,FUEL_PUMP,SN000019,0.1332,temperature +13.6 C vs fleet baseline for this part and climate,last fault code OTHER,3 fault messages in the last 30 days,0
+2026-09-07,VN-AV21,ENG2,HYD_PUMP,SN000251,0.1194,2 fault messages in the last 7 days,2 fault messages in the last 30 days,days_since_last_shop_visit = 554.0,0
+2026-06-01,VN-AW22,ENG2,HYD_PUMP,SN000261,0.1156,temperature +11.2 C vs fleet baseline for this part and climate,4 fault messages in the last 30 days,tsi_hours = 9404.7,0
+2026-06-08,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.1072,days_since_last_shop_visit = 584.0,cycles since installation 3.0x the part-number median,ambient_temp_c = 30.0,0
+2026-08-17,VN-BA26,ENG1,STARTER_GEN,SN000319,0.1009,oil debris 11.0 ppm,5 fault messages in the last 30 days,last fault code OTHER,1
+2026-09-21,VN-AX23,ENG2,HYD_PUMP,SN000271,0.0972,fault messages (30d) +5 since last snapshot,2 fault messages in the last 7 days,5 fault messages in the last 30 days,0
+2026-07-20,VN-BD29,ENG1,BLEED_VALVE,SN000351,0.0908,2 fault messages in the last 30 days,last fault code OTHER,days_since_last_shop_visit = 587.0,0
+2026-08-03,VN-AF05,ENG1,BLEED_VALVE,SN000058,0.0905,2 fault messages in the last 7 days,3 fault messages in the last 30 days,last fault code OTHER,1
+2026-08-31,VN-AZ25,APU,APU_STARTER,SN000306,0.0904,2 fault messages in the last 7 days,2 fault messages in the last 30 days,cycles since installation 3.2x the part-number median,0
+2026-07-13,VN-AG06,ENG1,BLEED_VALVE,SN000072,0.0864,2 fault messages in the last 7 days,2 fault messages in the last 30 days,cycles since installation 2.5x the part-number median,0
+2026-06-01,VN-AB01,ENG2,HYD_PUMP,SN000003,0.0792,temperature +9.9 C vs this unit's history,temperature +11.0 C vs fleet baseline for this part and climate,tsi_hours = 8581.2,0
+2026-06-22,VN-BA26,ACW,HYD_PUMP,SN000309,0.0789,fault messages (30d) +6 since last snapshot,7 fault messages in the last 30 days,5 fault messages in the last 7 days,0
+2026-06-22,VN-AZ25,CTR,FUEL_PUMP,SN000302,0.0757,last fault code OTHER,2 fault messages in the last 30 days,vibration +0.06 ips vs this unit's history,1
+2026-09-28,VN-AK10,ENG1,BLEED_VALVE,SN000122,0.0735,3 fault messages in the last 30 days,last fault code OTHER,1 MEL deferrals in 30 days,0
+2026-07-27,VN-BD29,ENG1,BLEED_VALVE,SN000351,0.0711,2 fault messages in the last 30 days,days_since_last_shop_visit = 594.0,temp_vs_pn_baseline = nan,1
+2026-09-28,VN-AS18,APU,APU_STARTER,SN000222,0.0703,fault messages (30d) +5 since last snapshot,5 fault messages in the last 30 days,4 fault messages in the last 7 days,0
+2026-06-01,VN-AG06,CTR,FUEL_PUMP,SN000069,0.0618,last fault code OTHER,2 fault messages in the last 30 days,temperature +9.1 C vs fleet baseline for this part and climate,0
+2026-07-13,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.0605,fault messages (30d) +5 since last snapshot,5 fault messages in the last 30 days,last fault code OTHER,1
+2026-09-21,VN-BB27,ENG1,STARTER_GEN,SN000334,0.0582,last fault code OTHER,2 fault messages in the last 30 days,temp_vs_pn_baseline = nan,0
+2026-09-07,VN-AD03,ENG2,HYD_PUMP,SN000030,0.0563,days_since_last_shop_visit = 644.0,temperature +12.2 C vs this unit's history,temperature +13.5 C vs fleet baseline for this part and climate,0
+2026-08-24,VN-AK10,ENG2,HYD_PUMP,SN000115,0.0545,fault messages (30d) +6 since last snapshot,7 fault messages in the last 30 days,3 fault messages in the last 7 days,0
+2026-08-03,VN-AE04,ENG1,BLEED_VALVE,SN000048,0.0544,temperature +12.0 C vs this unit's history,temperature +13.6 C vs fleet baseline for this part and climate,temperature change since last snapshot +11.1 C,1
+2026-09-21,VN-AQ16,ENG1,HYD_PUMP,SN000187,0.0528,days_since_last_shop_visit = 924.0,2 fault messages in the last 30 days,tsi_hours = 8843.4,0
+2026-06-01,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.0459,days_since_last_shop_visit = 577.0,cycles since installation 2.9x the part-number median,ambient_temp_c = 31.0,0
+2026-07-20,VN-AG06,ENG1,BLEED_VALVE,SN000072,0.0434,2 fault messages in the last 30 days,temperature +9.1 C vs fleet baseline for this part and climate,temperature +7.6 C vs this unit's history,0
+2026-08-24,VN-AD03,APU,APU_STARTER,SN000039,0.043,2 fault messages in the last 30 days,temp_vs_pn_baseline = nan,days_since_last_shop_visit = 416.0,0
+2026-09-07,VN-AH07,ENG1,BLEED_VALVE,SN000083,0.0403,days_since_last_shop_visit = 505.0,cycles since installation 2.6x the part-number median,temperature change since last snapshot +8.1 C,0
+2026-07-06,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.0381,days_since_last_shop_visit = 612.0,cycles since installation 3.1x the part-number median,ambient_temp_c = 30.3,0
+2026-09-28,VN-BD29,LH,FUEL_PUMP,SN000350,0.037,avg_fh_per_fc = 1.06,cycles since installation 4.1x the part-number median,2 previous unscheduled removals of this serial,0
+2026-08-03,VN-BE30,ENG1,STARTER_GEN,SN000369,0.0354,last fault code OTHER,2 fault messages in the last 30 days,temp_vs_pn_baseline = nan,0
+2026-09-21,VN-AH07,ENG1,BLEED_VALVE,SN000083,0.0343,days_since_last_shop_visit = 519.0,cycles since installation 2.7x the part-number median,vibration 0.14 ips,0
+2026-08-31,VN-AD03,ENG2,HYD_PUMP,SN000030,0.0333,days_since_last_shop_visit = 637.0,3 fault messages in the last 30 days,cycles since installation 1.9x the part-number median,0
+2026-06-22,VN-BC28,LH,FUEL_PUMP,SN000341,0.0332,cycles since installation 2.3x the part-number median,avg_fh_per_fc = 1.03,ambient_temp_c = 37.5,0
+2026-08-17,VN-AD03,ENG1,BLEED_VALVE,SN000037,0.0332,2 fault messages in the last 30 days,days_since_last_shop_visit = 459.0,cycles since installation 2.4x the part-number median,0
+2026-08-10,VN-AJ09,CTR,FUEL_PUMP,SN000105,0.0331,last fault code 28-21-01,vibration +0.07 ips vs this unit's history,days_since_last_shop_visit = 434.0,0
+2026-08-10,VN-AD03,ENG2,HYD_PUMP,SN000030,0.0331,days_since_last_shop_visit = 616.0,1 previous unscheduled removals of this serial,1 fault messages in the last 30 days,0
+2026-08-10,VN-AO14,ENG1,BLEED_VALVE,SN000170,0.0321,temperature +11.1 C vs fleet baseline for this part and climate,temperature +10.0 C vs this unit's history,snapshots_since_install = 60,0
+2026-06-29,VN-AJ09,ENG1,BLEED_VALVE,SN000106,0.0303,days_since_last_shop_visit = 605.0,cycles since installation 3.1x the part-number median,2293 cycles since installation,0
+2026-06-01,VN-AE04,ENG1,BLEED_VALVE,SN000048,0.0303,vibration +0.44 ips vs part-number baseline,temperature +7.5 C vs this unit's history,cycles since installation 2.3x the part-number median,0
+2026-07-27,VN-AO14,ENG1,BLEED_VALVE,SN000170,0.0289,temperature +8.2 C vs this unit's history,temperature change since last snapshot +8.7 C,cycles since installation 2.1x the part-number median,0
+2026-06-29,VN-AE04,ENG1,BLEED_VALVE,SN000048,0.0271,cycles since installation 2.5x the part-number median,avg_fh_per_fc = 1.81,days_since_last_shop_visit = 439.0,0
+2026-07-06,VN-AK10,ENG2,HYD_PUMP,SN000115,0.027,3 fault messages in the last 30 days,ambient_temp_c = nan,fault messages (30d) +3 since last snapshot,0
+2026-08-24,VN-BD29,LH,FUEL_PUMP,SN000350,0.0265,2 fault messages in the last 30 days,days_since_last_shop_visit = 417.0,ambient_temp_c = 20.2,0
+2026-07-13,VN-AB01,ENG2,HYD_PUMP,SN000003,0.0247,temperature +10.9 C vs fleet baseline for this part and climate,temperature +9.7 C vs this unit's history,tsi_hours = 8923.9,0
+2026-08-03,VN-AM12,ENG1,HYD_PUMP,SN000136,0.0239,output pressure 3077 psi,cycles since installation 2.8x the part-number median,ambient_temp_c = 18.3,1
+2026-07-20,VN-AQ16,ENG1,HYD_PUMP,SN000187,0.0237,2 fault messages in the last 30 days,days_since_last_shop_visit = 861.0,tsi_hours = 8294.6,0
+2026-09-14,VN-AC02,ENG1,BLEED_VALVE,SN000023,0.0222,last fault code OTHER,3 fault messages in the last 30 days,3 pilot reports in 30 days,0

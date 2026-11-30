@@ -1,0 +1,15 @@
+{
+  "recall": 0.8181818181818182,
+  "precision": 0.37894736842105264,
+  "tp": 36,
+  "fp": 59,
+  "fn": 8,
+  "alerts_per_100_mean": 3.6398467432950192,
+  "alerts_per_100_max_week": 4.827586206896552,
+  "cost_usd": 270800,
+  "cost_no_model_usd": 1100000,
+  "pr_auc": 0.6860995170350828,
+  "roc_auc": 0.9194094097640474,
+  "recall_ci95": "[0.70, 0.93]",
+  "savings_vs_no_model_usd": 829200
+}
